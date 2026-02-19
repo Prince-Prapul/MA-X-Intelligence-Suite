@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+@theme {
+  --color-matrix-teal: #00a29b;
+  --color-matrix-blue: #40526f;
+  --color-matrix-dark: #313e5b;
+  --color-matrix-check: #10b981;
+  --color-matrix-warn: #e9d8a6;
+  --color-matrix-danger: #ae2012;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #888;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
